@@ -1,6 +1,6 @@
 # Peramalan Kunjungan Wisatawan Mancanegara di Perbatasan Darat Kalimantan Barat
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/peramalan-wisman-perbatasan-kalbar/blob/main/notebooks/01_Peramalan_Wisman_Perbatasan_Kalbar.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RayaBilfikri/peramalan-wisman-perbatasan-kalbar/blob/main/notebooks/01_Peramalan_Wisman_Perbatasan_Kalbar.ipynb)
 
 Repositori ini berisi data, kode, dan hasil untuk artikel:
 
@@ -35,7 +35,7 @@ Program Studi Sistem Informasi, FMIPA, Universitas Tanjungpura.
 **Komputer lokal.**
 
 ```
-git clone https://github.com/USERNAME/peramalan-wisman-perbatasan-kalbar.git
+git clone https://github.com/RayaBilfikri/peramalan-wisman-perbatasan-kalbar.git
 cd peramalan-wisman-perbatasan-kalbar
 pip install -r requirements.txt
 jupyter notebook notebooks/01_Peramalan_Wisman_Perbatasan_Kalbar.ipynb
