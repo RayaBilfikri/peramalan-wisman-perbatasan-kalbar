@@ -1,0 +1,13 @@
+{
+  "title": "Data dan kode: Peramalan Kunjungan Wisatawan Mancanegara di Perbatasan Darat Kalimantan Barat",
+  "upload_type": "software",
+  "description": "Data, notebook analisis, dan hasil untuk artikel tentang peramalan kunjungan wisatawan mancanegara melalui PLBN Entikong, Aruk, dan Nanga Badau dengan naif musiman, Holt-Winters, SARIMA, SARIMAX, dan XGBoost, dievaluasi dengan skema rolling-origin.",
+  "creators": [
+    {"name": "Bilfikri, Muhammad Raya", "affiliation": "Universitas Tanjungpura"},
+    {"name": "Roihan, Muhammad", "affiliation": "Universitas Tanjungpura"},
+    {"name": "Ramadhan, Muhammad Fikry", "affiliation": "Universitas Tanjungpura"}
+  ],
+  "keywords": ["peramalan deret waktu", "wisatawan mancanegara", "Kalimantan Barat", "SARIMA", "Holt-Winters", "XGBoost", "rolling-origin"],
+  "license": "MIT",
+  "language": "ind"
+}
